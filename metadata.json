@@ -1,0 +1,8 @@
+{
+  "name": "SocialConnect",
+  "description": "A high-fidelity Facebook-inspired social media mobile experience with AI-powered feed generation and smart interactions.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
